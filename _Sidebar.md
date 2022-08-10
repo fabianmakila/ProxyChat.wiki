@@ -2,4 +2,8 @@
 
 * [Installation](./installation)
 
+# Features
+
+* [Channels](./channels)
+
 # API
