@@ -1,5 +1,5 @@
 # Getting started
 
-* [Installation](/installation)
+* [Installation](./installation)
 
 # API
