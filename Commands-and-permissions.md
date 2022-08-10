@@ -1,28 +1,31 @@
-# Commands
+## Announcements
+Command | Aliases | Usage | Description | Permission
+--- | --- | --- | --- | ---
+`/announcements` | - | `/broadcast [true\|false]` | Toggle announcements on/off. | `proxychat.command.announcements`
+
+## Broadcast
+Command | Aliases | Usage | Description | Permission
+--- | --- | --- | --- | ---
+`/broadcast` | `/bc` | `/broadcast <message>` | Sends a proxy wide broadcast message. | `proxychat.command.broadcast`
 
 ## Channels
-| Command | Description | Permission |
---- | --- | ---
-`/channel list` | Lists available channels. | `proxychat.command.channel`
-`/channel <mute\|unmute> <channel>` | Mutes/unmutes a channel. | `proxychat.command.channel`
+Command | Aliases | Usage | Description | Permission
+--- | --- | --- | --- | ---
+`/channel` | `/ch` | `/channel <list\|mute\|unmute>` | View and mute channels. | `proxychat.command.channel`
 
-## Private messaging
-| Command | Aliases | Decription | Permission |
---- | --- | --- | ---
-`/message <player> <message>` | `/msg`, `/dm` | Sends a private message to other player. | `proxychat.command.message`
-`/messages <on\|off>` | - | Enable/disable private messages. | `proxychat.command.message`
-`/reply <message>` | `/r` | Reply to the last player that messaged you. | `proxychat.command.message`
+## Private messages
+Command | Aliases | Usage | Description | Permission
+--- | --- | --- | --- | ---
+`/message` | `/msg`, `/dm` | `/message <player> <message>` | Send a private message to a player. | `proxychat.command.message`
+`/reply` | `/r` | `/reply <message>` | Reply to the last player that messaged you. | `proxychat.command.message`
+`/messages` | `/msgs` | `/messages <spy\|toggle>` | Change various message settings. | `proxychat.command.messages`
 
-## Admin commands
-| Command | Aliases | Description | Permission |
---- | --- | --- | ---
-`/broadcast <message>` | `/bc` | Sends a proxy-wide message. | `proxychat.command.broadcast`
-`/messages spy` | - | Toggles wheter you will see players private messages. | `proxychat.command.broadcast`
-`/proxychat <reload>` | - | Reloads the plugin configuration. | `proxychat.command.proxychat`
+---
 
-## Other
-| Command | Description | Permission |
---- | --- | ---
-`/announcement <show\|hide>` | ??? | `proxychat.command.announcement`
+## Admin
+Command | Aliases | Usage | Description | Permission
+--- | --- | --- | --- | ---
+`/proxychat` | - | `/proxychat <about\|reload>` | Manage and view info about the plugin. | `proxychat.command.proxychat`
 
-# Other permissions
+
+
