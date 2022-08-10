@@ -1,6 +1,7 @@
 # Getting started
 
-* [Installation](./installation)
+* [Installation](./Installation)
+* [Commands and permissions](./Commands-and-permissions)
 
 # Features
 
