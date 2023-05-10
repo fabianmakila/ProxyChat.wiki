@@ -6,6 +6,4 @@
 # Features
 
 * [Channels](./channels)
-
-# API
-Soon(tm)
+* [Plugin hooks](./plugin-hooks)
