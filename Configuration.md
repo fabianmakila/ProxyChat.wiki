@@ -10,6 +10,8 @@ The only exception being the channels configuration.
 ## MiniMessage
 ProxyChat supports the [MiniMessage](https://docs.advntr.dev/minimessage/format.html) format in all configurable messages.
 
+If you haven't already, I recommend you to check out the [MiniMessageViewer](https://webui.advntr.dev/) which helps with the message editing *tremendously*.
+
 ## config.yml
 The main configuration of the plugin.
 
