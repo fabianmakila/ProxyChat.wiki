@@ -51,7 +51,7 @@ Bypass permission: `proxychat.command.message.bypass`
 
 ## Channels
 **Syntax:** `/channel <list|mute|unmute>`  
-**Aliases:** `ch`
+**Aliases:** `/ch`
 
 ### List
 **Description:** Lists all chat channels that the player has permission.  
