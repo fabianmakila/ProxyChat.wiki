@@ -49,12 +49,30 @@ Bypass permission: `proxychat.command.message.bypass`
 **Aliases:** `/ignorelist`  
 **Permission:** `proxychat.command.block`
 
+## Channels
+**Syntax:** `/channel <list|mute|unmute>`  
+**Aliases:** `ch`
+
+### List
+**Description:** Lists all chat channels that the player has permission.  
+**Syntax:** `/channel list`  
+**Permission:** `proxychat.command.channel.list`
+
+### Mute
+**Description:** Mutes a channel.  
+**Syntax:** `/channel mute <channel>`  
+**Permission:** `proxychat.command.channel.mute`
+
+### Unmute
+**Description:** Unmutes a channel.  
+**Syntax:** `/channel unmute <channel>`  
+**Permission:** `proxychat.command.channel.unmute`
+
 ## Everything else
 Command | Aliases | Usage | Description | Permission
 --- | --- | --- | --- | ---
 `/announcements` | - | `/broadcast [true\|false]` | Toggle announcements on/off. | `proxychat.command.announcements`
 `/broadcast` | `/bc` | `/broadcast <message>` | Sends a proxy wide broadcast message. | `proxychat.command.broadcast`
-`/channel` | `/ch` | `/channel <list\|mute\|unmute>` | View and mute channels. | `proxychat.command.channel`
 `/proxychat` | - | `/proxychat <about\|reload>` | Manage and view info about the plugin. | `proxychat.command.proxychat`
 
 
