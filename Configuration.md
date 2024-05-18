@@ -3,7 +3,7 @@ Configuration files are located in the root of the plugin data folder.
 Most configuration values can be reloaded using the `/proxychat reload` command without having to restart the proxy, with the only exception being the channels configuration.
 
 ## MiniMessage
-ProxyChat supports the [MiniMessage](https://docs.advntr.dev/minimessage/format.html) format in all configurable messages.
+ProxyChat supports [MiniMessage](https://docs.advntr.dev/minimessage/format.html) and [MiniPlaceholders](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/User-Getting-Started) in all configurable messages.
 
 > [!TIP]
 > If you haven't already, I recommend you to check out the [MiniMessageViewer](https://webui.advntr.dev/) which helps with the message editing *tremendously*.
